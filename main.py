@@ -12,6 +12,7 @@
 from agents.research_agent import research_agent
 from agents.fact_checker import fact_checker
 from agents.writer_agent import writer_agent
+from agents.reviewer_agent import reviewer_agent
 
 topic = input("Enter a research topic: ")
 
@@ -23,6 +24,10 @@ print("\nFACT CHECKER\n")
 verification = fact_checker(research)
 print(verification)
 
-print("\nWriting Report\n")
+print("\nWRITER AGENT \n")
 report=writer_agent(research,verification)
 print(report)
+
+print("\nREVIEWER AGENT\n")
+review=reviewer_agent(report,verification)
+print(review)
